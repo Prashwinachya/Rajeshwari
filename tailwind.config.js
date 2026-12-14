@@ -73,10 +73,10 @@ export default {
         },
         glowPulse: {
           '0%, 100%': {
-            boxShadow: '0 2px 12px rgba(71,85,105,0.15)',
+            boxShadow: '0 2px 12px rgba(236,72,153,0.15)',
           },
           '50%': {
-            boxShadow: '0 4px 24px rgba(71,85,105,0.25)',
+            boxShadow: '0 4px 24px rgba(236,72,153,0.25)',
           },
         },
         shimmer: {
@@ -85,12 +85,12 @@ export default {
         },
       },
       boxShadow: {
-        'soft': '0 1px 3px rgba(0,0,0,0.04), 0 4px 12px rgba(0,0,0,0.04)',
-        'soft-md': '0 2px 8px rgba(0,0,0,0.06), 0 8px 24px rgba(0,0,0,0.06)',
-        'soft-lg': '0 4px 16px rgba(0,0,0,0.08), 0 12px 40px rgba(0,0,0,0.06)',
-        'accent-sm': '0 2px 12px rgba(71,85,105,0.12)',
-        'accent-md': '0 4px 20px rgba(71,85,105,0.18)',
-        'accent-lg': '0 8px 30px rgba(71,85,105,0.22)',
+        'soft': '0 1px 3px rgba(15,23,42,0.04), 0 4px 12px rgba(15,23,42,0.04)',
+        'soft-md': '0 2px 8px rgba(15,23,42,0.06), 0 8px 24px rgba(15,23,42,0.06)',
+        'soft-lg': '0 4px 16px rgba(15,23,42,0.08), 0 12px 40px rgba(15,23,42,0.06)',
+        'accent-sm': '0 2px 12px rgba(236,72,153,0.12)',
+        'accent-md': '0 4px 20px rgba(236,72,153,0.18)',
+        'accent-lg': '0 8px 30px rgba(236,72,153,0.22)',
       },
     },
   },
